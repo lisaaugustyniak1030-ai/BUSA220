@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BUSA 220 — Unit 4 Discussion Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a18; --ink-muted: #5a5a54; --ink-faint: #9a9a90;
+    --paper: #f9f6f0; --paper-warm: #f2ede4; --paper-card: #ffffff; --rule: #e2ddd4;
+    --accent: #6a3a7a; --accent-light: #f0eaf5; --accent-mid: #c8a8d8;
+    --radius: 4px; --radius-lg: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--paper); color: var(--ink); font-size: 15px; line-height: 1.6; min-height: 100vh; }
+  .page-wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+  .page-header { border-bottom: 1.5px solid var(--ink); padding-bottom: 20px; margin-bottom: 36px; }
+  .course-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 8px; }
+  .unit-badge { display: inline-block; font-size: 12px; font-weight: 500; padding: 4px 14px; border-radius: 20px; background: var(--accent-light); color: var(--accent); margin-bottom: 10px; }
+  .page-title { font-family: 'DM Serif Display', serif; font-size: 34px; line-height: 1.15; margin-bottom: 10px; }
+  .page-subtitle { font-size: 14px; color: var(--ink-muted); max-width: 620px; line-height: 1.65; }
+  .how-bar { background: var(--paper-warm); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 14px 20px; display: flex; gap: 10px; margin-bottom: 40px; flex-wrap: wrap; align-items: flex-start; }
+  .how-item { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: var(--ink-muted); flex: 1; min-width: 180px; }
+  .how-icon { width: 28px; height: 28px; border-radius: 50%; background: var(--accent-light); color: var(--accent); font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .how-text strong { display: block; color: var(--ink); font-weight: 500; font-size: 13px; margin-bottom: 1px; }
+  .scenario-block { margin-bottom: 40px; }
+  .scenario-header { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px; padding-bottom: 14px; border-bottom: 0.5px solid var(--rule); }
+  .scenario-num { width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 3px; }
+  .scenario-meta { flex: 1; }
+  .scenario-persona { font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }
+  .scenario-title { font-family: 'DM Serif Display', serif; font-size: 20px; line-height: 1.2; margin-bottom: 3px; }
+  .scenario-concepts { font-size: 12px; color: var(--ink-faint); }
+  .prompt-card { background: var(--paper-card); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 20px 22px; margin-bottom: 12px; position: relative; overflow: hidden; }
+  .prompt-card::before { content: ''; position: absolute; top: 0; left: 0; bottom: 0; width: 3px; }
+  .prompt-card.required::before { background: var(--accent); }
+  .prompt-card.extension::before { background: var(--accent-mid); }
+  .prompt-type { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px; }
+  .prompt-card.required .prompt-type { color: var(--accent); }
+  .prompt-card.extension .prompt-type { color: var(--ink-faint); }
+  .prompt-text { font-size: 15px; line-height: 1.65; color: var(--ink); margin-bottom: 12px; font-family: 'DM Serif Display', serif; font-style: italic; }
+  .prompt-guidance { font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+  .prompt-guidance strong { color: var(--ink); font-weight: 500; }
+  .peer-frame { background: var(--accent-light); border: 0.5px solid var(--accent-mid); border-radius: var(--radius-lg); padding: 16px 20px; margin-top: 10px; }
+  .peer-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .peer-text { font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+  .unit-closer { background: var(--paper-warm); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 20px 24px; margin-top: 48px; }
+  .closer-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 8px; }
+  .closer-question { font-family: 'DM Serif Display', serif; font-size: 18px; line-height: 1.45; color: var(--ink); }
+  .divider { border: none; border-top: 0.5px solid var(--rule); margin: 40px 0; }
+  @media (max-width: 600px) { .page-title { font-size: 26px; } .scenario-title { font-size: 17px; } }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <header class="page-header">
+    <div class="course-tag">BUSA 220 — Organizational Behavior</div>
+    <div class="unit-badge">Unit 4 Discussion Guide</div>
+    <h1 class="page-title">Organizational Processes</h1>
+    <p class="page-subtitle">Complete the Unit 4 practice scenarios before class. Use these prompts to guide your small-group discussion. Each scenario has one required prompt and one optional extension for deeper analysis.</p>
+  </header>
+
+  <div class="how-bar">
+    <div class="how-item"><div class="how-icon">①</div><div class="how-text"><strong>Before class</strong>Complete at least one Unit 4 scenario in the Practice Lab</div></div>
+    <div class="how-item"><div class="how-icon">②</div><div class="how-text"><strong>In your group</strong>Share which scenario you chose and how you responded</div></div>
+    <div class="how-item"><div class="how-icon">③</div><div class="how-text"><strong>Discuss together</strong>Work through the required prompt, then tackle the extension if time allows</div></div>
+  </div>
+
+  <!-- SCENARIO 1 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">1</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Devon · Project Lead</div>
+        <div class="scenario-title">The corner cutter</div>
+        <div class="scenario-concepts">Ethical decision-making · Managerial accountability · Decision-making under pressure · Cultures of integrity</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Devon did something wrong — but he came forward voluntarily. Using Griffin's ethical decision-making framework, how should a manager weigh accountability against the value of creating a culture where people feel safe admitting mistakes?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Have group members share what they said to Devon and what score they received. Did responses that led with accountability score higher — or responses that led with understanding? What does Griffin say about the manager's role in shaping ethical culture beyond just enforcing rules?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">One group member argues Devon must face formal consequences or the message sent to the team is "dishonesty is fine if you confess." Another argues that punishing someone who came forward voluntarily destroys the psychological safety needed for ethical cultures to thrive. Use Griffin to find the position that honors both concerns.</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"Griffin argues that most unethical behavior in organizations isn't driven by bad people — it's driven by bad systems. What in Devon's situation suggests a systemic problem, and what would Griffin recommend the manager do beyond addressing Devon individually?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> Devon said the pressure was high. What does Griffin say about how performance pressure, unclear expectations, and reward systems shape ethical decision-making? What structural changes would reduce the likelihood of this happening again?
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SCENARIO 2 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">2</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Ingrid · Director</div>
+        <div class="scenario-title">The political power play</div>
+        <div class="scenario-concepts">Organizational politics · Power dynamics · Resource allocation · Structural conflict</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Ingrid has documentation. But Griffin distinguishes between legitimate influence and organizational politics. How do you determine which one Brennan is engaged in — and does that distinction change how the manager should respond?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Griffin defines organizational politics as behavior that advances personal interests at the expense of organizational goals. Does Brennan's behavior fit that definition, or is he just an effective operator? How did your scenario responses handle Ingrid's certainty — did you validate it, probe it, or push back on it? What did the feedback suggest?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">One person plays Ingrid — convinced she's right and frustrated by any hesitation. One person plays a manager who validates her concern and commits to investigating. One person plays a manager who is skeptical and asks harder questions about her evidence. How does Ingrid respond to each — and what does Griffin say about managing upward political conflict fairly?</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"Griffin argues that some level of organizational politics is inevitable — and that effective managers learn to navigate it rather than eliminate it. What would it look like to help Ingrid build her own political effectiveness, rather than just asking you to fight her battle?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> Think about Griffin's discussion of coalition building, network relationships, and informal influence. What political skills would help Ingrid in this situation — and is it the manager's job to teach them?
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SCENARIO 3 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">3</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Nadia · Coordinator</div>
+        <div class="scenario-title">The culture clash</div>
+        <div class="scenario-concepts">Organizational culture · Socialization · Informal norms · Inclusion</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Nadia is struggling with invisible rules — norms that nobody wrote down and nobody explained. Using Griffin's framework on organizational culture and socialization, what is the team's responsibility to Nadia, and what is Nadia's responsibility to herself?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Griffin describes organizational culture as having visible artifacts, expressed values, and underlying assumptions. Which layer is giving Nadia the most trouble? Did your group's scenario responses try to explain the culture, change it, or help Nadia adapt to it? What does Griffin suggest is the right approach — and does it depend on whether the culture is healthy?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">One group member argues the team's culture is exclusionary and the manager should push to change it. Another argues that culture evolves slowly and Nadia needs practical tools to navigate what exists right now. A third argues both are true but in sequence — which comes first? Use Griffin to structure your answer.</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"Griffin argues that strong cultures can be a source of competitive advantage — but also a barrier to diversity and inclusion. How does Nadia's experience illustrate this tension, and what does it suggest about the limits of cultural strength as an organizational asset?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> When does a cohesive, high-performing culture tip into a culture that excludes people who think differently? What is the manager's role in preserving cultural strengths while addressing cultural blind spots?
+      </div>
+    </div>
+  </div>
+
+  <div class="unit-closer">
+    <div class="closer-label">Unit 4 synthesis — bring this to your full group</div>
+    <div class="closer-question">"Devon, Ingrid, and Nadia each exposed something that wasn't working at the organizational level — not just the individual level. What does Griffin's Unit 4 framework suggest about the manager's responsibility when individual problems are symptoms of deeper organizational dysfunction?"</div>
+  </div>
+
+</div>
+</body>
+</html>

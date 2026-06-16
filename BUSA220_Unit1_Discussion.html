@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BUSA 220 — Unit 1 Discussion Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a18; --ink-muted: #5a5a54; --ink-faint: #9a9a90;
+    --paper: #f9f6f0; --paper-warm: #f2ede4; --paper-card: #ffffff; --rule: #e2ddd4;
+    --accent: #2d5a8a; --accent-light: #e8f0f8; --accent-mid: #b8cfe8;
+    --radius: 4px; --radius-lg: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--paper); color: var(--ink); font-size: 15px; line-height: 1.6; min-height: 100vh; }
+  .page-wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  .page-header { border-bottom: 1.5px solid var(--ink); padding-bottom: 20px; margin-bottom: 36px; }
+  .course-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 8px; }
+  .unit-badge { display: inline-block; font-size: 12px; font-weight: 500; padding: 4px 14px; border-radius: 20px; background: var(--accent-light); color: var(--accent); margin-bottom: 10px; }
+  .page-title { font-family: 'DM Serif Display', serif; font-size: 34px; line-height: 1.15; margin-bottom: 10px; }
+  .page-subtitle { font-size: 14px; color: var(--ink-muted); max-width: 620px; line-height: 1.65; }
+
+  .how-bar { background: var(--paper-warm); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 14px 20px; display: flex; gap: 10px; margin-bottom: 40px; flex-wrap: wrap; align-items: flex-start; }
+  .how-item { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: var(--ink-muted); flex: 1; min-width: 180px; }
+  .how-icon { width: 28px; height: 28px; border-radius: 50%; background: var(--accent-light); color: var(--accent); font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .how-text strong { display: block; color: var(--ink); font-weight: 500; font-size: 13px; margin-bottom: 1px; }
+
+  .scenario-block { margin-bottom: 40px; }
+  .scenario-header { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px; padding-bottom: 14px; border-bottom: 0.5px solid var(--rule); }
+  .scenario-num { width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 3px; }
+  .scenario-meta { flex: 1; }
+  .scenario-persona { font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }
+  .scenario-title { font-family: 'DM Serif Display', serif; font-size: 20px; line-height: 1.2; margin-bottom: 3px; }
+  .scenario-concepts { font-size: 12px; color: var(--ink-faint); }
+
+  .prompt-card { background: var(--paper-card); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 20px 22px; margin-bottom: 12px; position: relative; overflow: hidden; }
+  .prompt-card::before { content: ''; position: absolute; top: 0; left: 0; bottom: 0; width: 3px; }
+  .prompt-card.required::before { background: var(--accent); }
+  .prompt-card.extension::before { background: var(--accent-mid); }
+  .prompt-type { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px; }
+  .prompt-card.required .prompt-type { color: var(--accent); }
+  .prompt-card.extension .prompt-type { color: var(--ink-faint); }
+  .prompt-text { font-size: 15px; line-height: 1.65; color: var(--ink); margin-bottom: 12px; font-family: 'DM Serif Display', serif; font-style: italic; }
+  .prompt-guidance { font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+  .prompt-guidance strong { color: var(--ink); font-weight: 500; }
+
+  .peer-frame { background: var(--accent-light); border: 0.5px solid var(--accent-mid); border-radius: var(--radius-lg); padding: 16px 20px; margin-top: 10px; }
+  .peer-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .peer-text { font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+
+  .unit-closer { background: var(--paper-warm); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 20px 24px; margin-top: 48px; }
+  .closer-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 8px; }
+  .closer-question { font-family: 'DM Serif Display', serif; font-size: 18px; line-height: 1.45; color: var(--ink); }
+
+  .divider { border: none; border-top: 0.5px solid var(--rule); margin: 40px 0; }
+
+  @media (max-width: 600px) { .page-title { font-size: 26px; } .scenario-title { font-size: 17px; } }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <header class="page-header">
+    <div class="course-tag">BUSA 220 — Organizational Behavior</div>
+    <div class="unit-badge">Unit 1 Discussion Guide</div>
+    <h1 class="page-title">Introduction to Organizational Behavior</h1>
+    <p class="page-subtitle">Complete the Unit 1 practice scenarios before class. Use these prompts to guide your small-group discussion. Each scenario has one required prompt and one optional extension for deeper analysis.</p>
+  </header>
+
+  <div class="how-bar">
+    <div class="how-item">
+      <div class="how-icon">①</div>
+      <div class="how-text"><strong>Before class</strong>Complete at least one Unit 1 scenario in the Practice Lab</div>
+    </div>
+    <div class="how-item">
+      <div class="how-icon">②</div>
+      <div class="how-text"><strong>In your group</strong>Share which scenario you chose and how you responded</div>
+    </div>
+    <div class="how-item">
+      <div class="how-icon">③</div>
+      <div class="how-text"><strong>Discuss together</strong>Work through the required prompt, then tackle the extension if time allows</div>
+    </div>
+  </div>
+
+  <!-- SCENARIO 1 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">1</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Alex · New Hire</div>
+        <div class="scenario-title">The first-week mismatch</div>
+        <div class="scenario-concepts">Psychological contracts · Person–organization fit · Organizational socialization</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Alex feels the job he accepted is not the job he got. Using Griffin's concept of the psychological contract, what obligation does the organization have here — and what should the manager do first?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Have each person in your group share what they said to Alex in the scenario and what feedback they received. Then discuss: what did the strongest responses have in common? What did Griffin say about unmet expectations during socialization?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">After your group discusses, have one person argue that Alex is simply being unrealistic — that adjusting to any new job takes time and the psychological contract framing doesn't apply here. Have others respond using evidence from Griffin.</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"What's the difference between a manager who fixes this situation and one who loses Alex within 90 days? What specific behaviors separate them — and which Griffin concepts explain why?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> Think beyond the immediate conversation. Consider person–organization fit, realistic job previews, and what Griffin says about the costs of early turnover. Where does managerial responsibility begin and end?
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SCENARIO 2 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">2</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Carmen · Team Member</div>
+        <div class="scenario-title">The invisible contributor</div>
+        <div class="scenario-concepts">Attribution theory · Individual behavior · Belonging &amp; inclusion</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Carmen believes she is invisible — but the manager may not even be aware there's a problem. How does Griffin's attribution theory help explain how this gap develops, and whose responsibility is it to close it?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Compare your group's opening responses to Carmen. Did anyone immediately take responsibility as the manager, or did responses tend to shift focus back to Carmen? What does Griffin say about how managers attribute performance problems?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">Assign someone in the group to play Carmen — have them push back on the manager's response. What does a good manager say when Carmen asks "what am I doing wrong?" that doesn't put the problem entirely back on her?</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"Griffin describes OB as studying people in organizational context. How does Carmen's experience illustrate the idea that individual behavior cannot be fully understood without examining the context around it?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> Is Carmen's problem a Carmen problem or an organizational problem? Use Griffin's framework for understanding the interaction between individual behavior and organizational context to make your case.
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SCENARIO 3 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">3</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Ray · Experienced Employee</div>
+        <div class="scenario-title">The skeptical veteran</div>
+        <div class="scenario-concepts">Organizational cynicism · Management credibility · Employee attitudes</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Ray isn't wrong — many organizational initiatives do fail. How should a manager respond to legitimate cynicism without dismissing it or letting it derail the initiative? What does Griffin say about employee attitudes and how they form?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Share your group's responses to Ray. How many of you validated his experience before defending the new initiative? How many pushed back directly? Which approach did the feedback suggest was more effective — and why?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">One group member argues: "Ray is a valuable employee and his warnings deserve to be escalated, not managed away." Another argues: "His attitude is contagious and the manager's first job is to protect the team from it." Use Griffin to decide who is right — or find a third position.</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"Griffin discusses the challenge of managing people with deep organizational memory. What are the risks of ignoring someone like Ray, and what are the risks of over-accommodating him? Where is the line?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> Think about what Ray represents beyond just his own attitude — he is a signal about organizational history and culture. What does Griffin say about how experienced employees shape the attitudes of newer ones?
+      </div>
+    </div>
+  </div>
+
+  <div class="unit-closer">
+    <div class="closer-label">Unit 1 synthesis — bring this to your full group</div>
+    <div class="closer-question">"All three scenarios involve a manager who either knew there was a problem or was about to find out. What does Griffin's Unit 1 framework suggest is the single most important thing a manager can do in the first moments of any difficult employee conversation?"</div>
+  </div>
+
+</div>
+</body>
+</html>

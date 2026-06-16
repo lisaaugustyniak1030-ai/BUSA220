@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BUSA 220 — Unit 5 Discussion Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a18; --ink-muted: #5a5a54; --ink-faint: #9a9a90;
+    --paper: #f9f6f0; --paper-warm: #f2ede4; --paper-card: #ffffff; --rule: #e2ddd4;
+    --accent: #2a6a6a; --accent-light: #e0f0f0; --accent-mid: #88c8c8;
+    --radius: 4px; --radius-lg: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--paper); color: var(--ink); font-size: 15px; line-height: 1.6; min-height: 100vh; }
+  .page-wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+  .page-header { border-bottom: 1.5px solid var(--ink); padding-bottom: 20px; margin-bottom: 36px; }
+  .course-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 8px; }
+  .unit-badge { display: inline-block; font-size: 12px; font-weight: 500; padding: 4px 14px; border-radius: 20px; background: var(--accent-light); color: var(--accent); margin-bottom: 10px; }
+  .page-title { font-family: 'DM Serif Display', serif; font-size: 34px; line-height: 1.15; margin-bottom: 10px; }
+  .page-subtitle { font-size: 14px; color: var(--ink-muted); max-width: 620px; line-height: 1.65; }
+  .how-bar { background: var(--paper-warm); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 14px 20px; display: flex; gap: 10px; margin-bottom: 40px; flex-wrap: wrap; align-items: flex-start; }
+  .how-item { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: var(--ink-muted); flex: 1; min-width: 180px; }
+  .how-icon { width: 28px; height: 28px; border-radius: 50%; background: var(--accent-light); color: var(--accent); font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .how-text strong { display: block; color: var(--ink); font-weight: 500; font-size: 13px; margin-bottom: 1px; }
+  .scenario-block { margin-bottom: 40px; }
+  .scenario-header { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px; padding-bottom: 14px; border-bottom: 0.5px solid var(--rule); }
+  .scenario-num { width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 3px; }
+  .scenario-meta { flex: 1; }
+  .scenario-persona { font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }
+  .scenario-title { font-family: 'DM Serif Display', serif; font-size: 20px; line-height: 1.2; margin-bottom: 3px; }
+  .scenario-concepts { font-size: 12px; color: var(--ink-faint); }
+  .prompt-card { background: var(--paper-card); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 20px 22px; margin-bottom: 12px; position: relative; overflow: hidden; }
+  .prompt-card::before { content: ''; position: absolute; top: 0; left: 0; bottom: 0; width: 3px; }
+  .prompt-card.required::before { background: var(--accent); }
+  .prompt-card.extension::before { background: var(--accent-mid); }
+  .prompt-type { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px; }
+  .prompt-card.required .prompt-type { color: var(--accent); }
+  .prompt-card.extension .prompt-type { color: var(--ink-faint); }
+  .prompt-text { font-size: 15px; line-height: 1.65; color: var(--ink); margin-bottom: 12px; font-family: 'DM Serif Display', serif; font-style: italic; }
+  .prompt-guidance { font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+  .prompt-guidance strong { color: var(--ink); font-weight: 500; }
+  .peer-frame { background: var(--accent-light); border: 0.5px solid var(--accent-mid); border-radius: var(--radius-lg); padding: 16px 20px; margin-top: 10px; }
+  .peer-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .peer-text { font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+  .unit-closer { background: var(--paper-warm); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 20px 24px; margin-top: 48px; }
+  .closer-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 8px; }
+  .closer-question { font-family: 'DM Serif Display', serif; font-size: 18px; line-height: 1.45; color: var(--ink); }
+  .divider { border: none; border-top: 0.5px solid var(--rule); margin: 40px 0; }
+  @media (max-width: 600px) { .page-title { font-size: 26px; } .scenario-title { font-size: 17px; } }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <header class="page-header">
+    <div class="course-tag">BUSA 220 — Organizational Behavior</div>
+    <div class="unit-badge">Unit 5 Discussion Guide</div>
+    <h1 class="page-title">Organizational Dynamics</h1>
+    <p class="page-subtitle">Complete the Unit 5 practice scenarios before class. Use these prompts to guide your small-group discussion. Each scenario has one required prompt and one optional extension for deeper analysis.</p>
+  </header>
+
+  <div class="how-bar">
+    <div class="how-item"><div class="how-icon">①</div><div class="how-text"><strong>Before class</strong>Complete at least one Unit 5 scenario in the Practice Lab</div></div>
+    <div class="how-item"><div class="how-icon">②</div><div class="how-text"><strong>In your group</strong>Share which scenario you chose and how you responded</div></div>
+    <div class="how-item"><div class="how-icon">③</div><div class="how-text"><strong>Discuss together</strong>Work through the required prompt, then tackle the extension if time allows</div></div>
+  </div>
+
+  <!-- SCENARIO 1 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">1</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Sam · Veteran Employee</div>
+        <div class="scenario-title">The change resistor</div>
+        <div class="scenario-concepts">Lewin's change model · Sources of resistance · Change management strategies</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Sam isn't resisting change — she's resisting this change, for specific reasons. Using Lewin's three-stage model and Griffin's sources of resistance, what is Sam actually telling the manager — and how is that different from simple stubbornness?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Walk through Lewin's unfreeze–change–refreeze model as a group. Where is the organization in this process — and where is Sam? Griffin identifies several sources of resistance: uncertainty, threatened self-interest, different perceptions, loss of power. Which apply to Sam? How did your scenario responses address the source of resistance versus just the behavior?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">One group member argues Sam is a valuable early warning system and her concerns should be formally incorporated into the rollout plan. Another argues that accommodating vocal resistors sends the wrong signal to the rest of the team. A third argues both — but the timing of each matters. What does Griffin say about sequencing in change management?</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"Griffin describes several tactics for overcoming resistance to change: education, participation, facilitation, negotiation, and coercion. Which of these did your scenario response use — and which would Griffin recommend as a first move with someone like Sam, and why?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> Think about how Sam's 12 years of organizational memory can be used as an asset rather than a liability. What would it look like to involve her in the rollout in a way that channels her skepticism productively?
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SCENARIO 2 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">2</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Priya · Top Performer</div>
+        <div class="scenario-title">The burned-out overachiever</div>
+        <div class="scenario-concepts">Occupational stress · Burnout · Work-life balance · Manager responsibility for wellbeing</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Priya said it felt embarrassing to bring this up. What does that tell us about the team's culture around stress and vulnerability — and what is the manager's role in changing it, beyond just helping Priya in this one conversation?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Griffin identifies both individual and organizational causes of workplace stress. In Priya's case, what is driving the stress — workload, role ambiguity, lack of control, or something else? And why does she feel embarrassed about it? What does that say about the norms in this team, and who created those norms?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">One group member plays Priya in a follow-up conversation — she says she's fine now and doesn't want anything to change officially. One group member plays a manager who respects her wishes and moves on. Another plays a manager who gently pushes back and proposes structural changes anyway. What does Griffin say about the manager's responsibility for wellbeing when the employee says they're okay?</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"Griffin argues that high performers are often most at risk for burnout precisely because of their performance — organizations reward overwork, which reinforces it. How is this a systemic problem, and what would a manager have to change about how they recognize and reward Priya to address the root cause?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> Think about the signals the organization sends to high performers: what gets praised, what gets promoted, what gets ignored. How do those signals create the conditions for burnout — and what would Griffin-informed management look like as a preventive structure, not just a crisis response?
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SCENARIO 3 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">3</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Leon · Mid-Manager</div>
+        <div class="scenario-title">The restructuring casualty</div>
+        <div class="scenario-concepts">Organizational change · Career development · Retention · Employee development</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Leon came to you before accepting an outside offer — that's a gift. Using Griffin's framework on career development and employee retention, what does this conversation need to accomplish, and what does it tell you about how the reorg was handled in the first place?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Griffin identifies several factors in retention: growth opportunity, meaningful work, autonomy, and clear future. Which of these did the reorg damage for Leon? And what did your group's scenario responses try to offer him — reassurance, a concrete plan, or something else? What did the feedback suggest actually mattered to Leon?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">One group member argues the manager should make immediate, specific commitments to Leon about his future role. Another argues that making promises during a retention conversation the manager can't keep is worse than saying nothing. A third argues the manager's first job is to understand what Leon actually wants — and it might not be what they assume. Role-play the conversation from each of these starting positions.</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"Griffin argues that organizational change always creates winners and losers — and that the losers are rarely given a roadmap for what comes next. What responsibility does the organization bear for the Leon situation — and what would a well-managed restructuring have done differently to prevent this conversation from being necessary?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> Think about the change management steps Griffin recommends before, during, and after a restructuring. At what point did this organization fail Leon — and what would the unfreeze, change, and refreeze stages have looked like if they had been handled well for mid-managers specifically?
+      </div>
+    </div>
+  </div>
+
+  <div class="unit-closer">
+    <div class="closer-label">Unit 5 synthesis — bring this to your full group</div>
+    <div class="closer-question">"Sam, Priya, and Leon are all dealing with the aftermath of organizational decisions — a new system, a demanding culture, a restructuring. What does Griffin's Unit 5 framework say about the manager's role when the source of an employee's problem isn't the employee at all, but the organization itself?"</div>
+  </div>
+
+</div>
+</body>
+</html>

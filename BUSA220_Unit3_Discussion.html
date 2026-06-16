@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BUSA 220 — Unit 3 Discussion Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a18; --ink-muted: #5a5a54; --ink-faint: #9a9a90;
+    --paper: #f9f6f0; --paper-warm: #f2ede4; --paper-card: #ffffff; --rule: #e2ddd4;
+    --accent: #8a4a2a; --accent-light: #f5ece6; --accent-mid: #d8a888;
+    --radius: 4px; --radius-lg: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--paper); color: var(--ink); font-size: 15px; line-height: 1.6; min-height: 100vh; }
+  .page-wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+  .page-header { border-bottom: 1.5px solid var(--ink); padding-bottom: 20px; margin-bottom: 36px; }
+  .course-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 8px; }
+  .unit-badge { display: inline-block; font-size: 12px; font-weight: 500; padding: 4px 14px; border-radius: 20px; background: var(--accent-light); color: var(--accent); margin-bottom: 10px; }
+  .page-title { font-family: 'DM Serif Display', serif; font-size: 34px; line-height: 1.15; margin-bottom: 10px; }
+  .page-subtitle { font-size: 14px; color: var(--ink-muted); max-width: 620px; line-height: 1.65; }
+  .how-bar { background: var(--paper-warm); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 14px 20px; display: flex; gap: 10px; margin-bottom: 40px; flex-wrap: wrap; align-items: flex-start; }
+  .how-item { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: var(--ink-muted); flex: 1; min-width: 180px; }
+  .how-icon { width: 28px; height: 28px; border-radius: 50%; background: var(--accent-light); color: var(--accent); font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .how-text strong { display: block; color: var(--ink); font-weight: 500; font-size: 13px; margin-bottom: 1px; }
+  .scenario-block { margin-bottom: 40px; }
+  .scenario-header { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px; padding-bottom: 14px; border-bottom: 0.5px solid var(--rule); }
+  .scenario-num { width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 3px; }
+  .scenario-meta { flex: 1; }
+  .scenario-persona { font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }
+  .scenario-title { font-family: 'DM Serif Display', serif; font-size: 20px; line-height: 1.2; margin-bottom: 3px; }
+  .scenario-concepts { font-size: 12px; color: var(--ink-faint); }
+  .prompt-card { background: var(--paper-card); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 20px 22px; margin-bottom: 12px; position: relative; overflow: hidden; }
+  .prompt-card::before { content: ''; position: absolute; top: 0; left: 0; bottom: 0; width: 3px; }
+  .prompt-card.required::before { background: var(--accent); }
+  .prompt-card.extension::before { background: var(--accent-mid); }
+  .prompt-type { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px; }
+  .prompt-card.required .prompt-type { color: var(--accent); }
+  .prompt-card.extension .prompt-type { color: var(--ink-faint); }
+  .prompt-text { font-size: 15px; line-height: 1.65; color: var(--ink); margin-bottom: 12px; font-family: 'DM Serif Display', serif; font-style: italic; }
+  .prompt-guidance { font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+  .prompt-guidance strong { color: var(--ink); font-weight: 500; }
+  .peer-frame { background: var(--accent-light); border: 0.5px solid var(--accent-mid); border-radius: var(--radius-lg); padding: 16px 20px; margin-top: 10px; }
+  .peer-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .peer-text { font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+  .unit-closer { background: var(--paper-warm); border: 0.5px solid var(--rule); border-radius: var(--radius-lg); padding: 20px 24px; margin-top: 48px; }
+  .closer-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 8px; }
+  .closer-question { font-family: 'DM Serif Display', serif; font-size: 18px; line-height: 1.45; color: var(--ink); }
+  .divider { border: none; border-top: 0.5px solid var(--rule); margin: 40px 0; }
+  @media (max-width: 600px) { .page-title { font-size: 26px; } .scenario-title { font-size: 17px; } }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <header class="page-header">
+    <div class="course-tag">BUSA 220 — Organizational Behavior</div>
+    <div class="unit-badge">Unit 3 Discussion Guide</div>
+    <h1 class="page-title">Interpersonal Processes</h1>
+    <p class="page-subtitle">Complete the Unit 3 practice scenarios before class. Use these prompts to guide your small-group discussion. Each scenario has one required prompt and one optional extension for deeper analysis.</p>
+  </header>
+
+  <div class="how-bar">
+    <div class="how-item"><div class="how-icon">①</div><div class="how-text"><strong>Before class</strong>Complete at least one Unit 3 scenario in the Practice Lab</div></div>
+    <div class="how-item"><div class="how-icon">②</div><div class="how-text"><strong>In your group</strong>Share which scenario you chose and how you responded</div></div>
+    <div class="how-item"><div class="how-icon">③</div><div class="how-text"><strong>Discuss together</strong>Work through the required prompt, then tackle the extension if time allows</div></div>
+  </div>
+
+  <!-- SCENARIO 1 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">1</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Marcus · Analyst</div>
+        <div class="scenario-title">The feuding teammates</div>
+        <div class="scenario-concepts">Interpersonal conflict · Conflict resolution styles · Group cohesion · Team dynamics</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Marcus is asking you to take sides. Griffin identifies five conflict-handling styles: avoiding, accommodating, competing, compromising, and collaborating. Which style does Marcus want you to use — and which style does Griffin suggest is most appropriate here, and why?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Map your group's responses to Marcus onto Griffin's five conflict styles. How many of you accommodated his request? How many tried to hear both sides before responding? How did the feedback respond to each approach? What does Griffin say about when each style is appropriate?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">One group member argues the manager must talk to Aisha before doing anything else. Another argues the manager must respond to Marcus's ultimatum directly and decisively. A third argues the real issue is the team's tolerance for conflict — not Marcus or Aisha individually. Which position does Griffin's framework best support?</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"Griffin distinguishes between functional and dysfunctional conflict. Is the tension between Marcus and Aisha purely dysfunctional — or could there be an underlying substantive disagreement worth preserving? How would a manager tell the difference?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> Consider whether all interpersonal conflict should be resolved or whether some conflict, managed well, improves team performance. What criteria does Griffin offer for distinguishing conflict that should be resolved from conflict that should be redirected?
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SCENARIO 2 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">2</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Tasha · Team Lead</div>
+        <div class="scenario-title">The communication breakdown</div>
+        <div class="scenario-concepts">Communication channels · Noise &amp; distortion · Role ambiguity · Group coordination</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Tasha's team keeps failing at coordination — not because people don't care, but because information isn't flowing correctly. Using Griffin's communication model, where is the breakdown most likely occurring, and what structural fix would address it?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Walk through Griffin's communication model as a group: sender, encoding, channel, decoding, receiver, feedback, noise. Which element is most likely failing in Tasha's cross-functional team? Is this a channel problem, a noise problem, or something about role ambiguity? What did your scenario responses try to fix?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">Tasha wants structural help. One group member gives her a new meeting cadence. Another redesigns who owns what communication. A third argues the problem is interpersonal, not structural. Tasha (played by a group member) reacts to each. Which response actually addresses the root cause Griffin would identify?</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"Griffin notes that communication problems in organizations are often symptoms of deeper structural issues — role ambiguity, unclear authority, or misaligned incentives. What does Tasha's situation reveal about the team's structure, and what would Griffin recommend beyond better communication habits?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> This connects Unit 3 to Unit 4. If the communication keeps breaking down despite good intentions, what does that tell us about the organizational design? What is the manager's responsibility to escalate structural problems upward?
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SCENARIO 3 -->
+  <div class="scenario-block">
+    <div class="scenario-header">
+      <div class="scenario-num">3</div>
+      <div class="scenario-meta">
+        <div class="scenario-persona">Victor · Senior Lead</div>
+        <div class="scenario-title">The undermined leader</div>
+        <div class="scenario-concepts">Leadership credibility · Power &amp; influence · Group dynamics · Psychological safety</div>
+      </div>
+    </div>
+
+    <div class="prompt-card required">
+      <div class="prompt-type">● Required prompt</div>
+      <div class="prompt-text">"Victor lost the room — publicly. Griffin identifies several bases of power: legitimate, reward, coercive, expert, and referent. Which power bases did Victor lose in that meeting, and which ones can a manager help him rebuild — and how?"</div>
+      <div class="prompt-guidance">
+        <strong>To get started:</strong> Inventory Victor's power bases before and after the meeting. Which did Chen attack? Which survived? What did your group try in the scenario — did you focus on Victor's feelings, the team dynamics, or Chen's behavior directly? Which approach did Griffin's feedback reward?
+      </div>
+      <div class="peer-frame">
+        <div class="peer-label">Peer challenge</div>
+        <div class="peer-text">One group member argues the manager must confront Chen directly and publicly restore Victor's authority. Another argues that would make things worse — Victor needs to rebuild credibility through actions, not manager intervention. Have Victor (played by a group member) respond to both approaches. What does Griffin say about restoring referent power specifically?</div>
+      </div>
+    </div>
+
+    <div class="prompt-card extension">
+      <div class="prompt-type">◌ Extension prompt</div>
+      <div class="prompt-text">"Griffin connects leadership effectiveness to psychological safety — the belief that the team is a safe space to speak up, take risks, and disagree. How did the group's silence during Chen's interruption reflect on the team's psychological safety — and what does that tell the manager about the deeper problem Victor is facing?"</div>
+      <div class="prompt-guidance">
+        <strong>Go deeper:</strong> Victor's direct reports asked him if the roadmap was being scrapped — they went to him, not Chen. What does that tell us about where their loyalty lies? And if psychological safety is low in this team, whose responsibility is that to fix — Victor's or his manager's?
+      </div>
+    </div>
+  </div>
+
+  <div class="unit-closer">
+    <div class="closer-label">Unit 3 synthesis — bring this to your full group</div>
+    <div class="closer-question">"Marcus, Tasha, and Victor all came to their manager with an interpersonal problem. In each case, what was the manager being asked to do — and what does Griffin's Unit 3 framework suggest a manager should actually do when interpersonal processes break down?"</div>
+  </div>
+
+</div>
+</body>
+</html>
